@@ -4,7 +4,7 @@ A comprehensive backend system for managing financial data with role-based acces
 
 ## Features
 
-### ✅ Core Requirements Implemented
+### Core Requirements Implemented
 
 1. **User & Role Management**
    - Create and manage users with roles (viewer, analyst, admin)
@@ -41,7 +41,7 @@ A comprehensive backend system for managing financial data with role-based acces
    - Proper schema design with relationships
    - Indexes for query optimization
 
-### 🚀 Optional Enhancements
+###  Optional Enhancements
 
 - JWT-based authentication
 - Pagination for record listing
